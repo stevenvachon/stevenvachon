@@ -5,16 +5,16 @@
 
 | Name | Monthly Downloads ⬇ | Weekly Downloads |
 | ---- | -------------------: | ---------------: |
-| [is-plain-object](https://www.npmjs.com/package/is-plain-object) | 361,436,123 | 95,893,957 |
-| [camelcase-css](https://www.npmjs.com/package/camelcase-css) | 166,626,694 | 43,077,155 |
-| [relateurl](https://www.npmjs.com/package/relateurl) | 78,328,870 | 20,450,543 |
-| [url-to-options](https://www.npmjs.com/package/url-to-options) | 8,617,432 | 2,118,028 |
-| [isurl](https://www.npmjs.com/package/isurl) | 8,006,622 | 1,960,321 |
-| [http-equiv-refresh](https://www.npmjs.com/package/http-equiv-refresh) | 1,159,309 | 316,118 |
-| [evaluate-value](https://www.npmjs.com/package/evaluate-value) | 855,261 | 246,526 |
-| [normalize-html-whitespace](https://www.npmjs.com/package/normalize-html-whitespace) | 732,813 | 189,456 |
-| [hasurl](https://www.npmjs.com/package/hasurl) | 480,869 | 105,693 |
-| [universal-url](https://www.npmjs.com/package/universal-url) | 463,435 | 108,189 |
+| [is-plain-object](https://www.npmjs.com/package/is-plain-object) | 421,631,247 | 101,631,447 |
+| [camelcase-css](https://www.npmjs.com/package/camelcase-css) | 185,953,437 | 45,432,055 |
+| [relateurl](https://www.npmjs.com/package/relateurl) | 90,982,506 | 22,068,545 |
+| [url-to-options](https://www.npmjs.com/package/url-to-options) | 9,854,719 | 2,104,522 |
+| [isurl](https://www.npmjs.com/package/isurl) | 9,109,429 | 1,929,491 |
+| [http-equiv-refresh](https://www.npmjs.com/package/http-equiv-refresh) | 1,316,445 | 289,861 |
+| [evaluate-value](https://www.npmjs.com/package/evaluate-value) | 1,002,293 | 231,422 |
+| [normalize-html-whitespace](https://www.npmjs.com/package/normalize-html-whitespace) | 830,354 | 186,077 |
+| [hasurl](https://www.npmjs.com/package/hasurl) | 534,215 | 113,259 |
+| [universal-url](https://www.npmjs.com/package/universal-url) | 510,311 | 112,921 |
 
 ## Top 10 Most Popular [GitHub](https://github.com) Repositories (authored by me)
 
@@ -32,4 +32,4 @@
 | [camelcase-css](https://github.com/stevenvachon/camelcase-css) | 15 |
 
 ---
-File generated on: Sunday, November 15, 2026
+File generated on: Sunday, November 22, 2026

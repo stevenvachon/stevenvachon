@@ -5,16 +5,16 @@
 
 | Name | Monthly Downloads ⬇ | Weekly Downloads |
 | ---- | -------------------: | ---------------: |
-| [is-plain-object](https://www.npmjs.com/package/is-plain-object) | 436,173,909 | 104,521,811 |
-| [camelcase-css](https://www.npmjs.com/package/camelcase-css) | 190,114,145 | 46,673,406 |
-| [relateurl](https://www.npmjs.com/package/relateurl) | 95,776,027 | 23,014,398 |
-| [url-to-options](https://www.npmjs.com/package/url-to-options) | 9,177,748 | 2,269,138 |
-| [isurl](https://www.npmjs.com/package/isurl) | 8,640,868 | 2,083,560 |
-| [http-equiv-refresh](https://www.npmjs.com/package/http-equiv-refresh) | 1,324,117 | 348,714 |
-| [evaluate-value](https://www.npmjs.com/package/evaluate-value) | 1,086,658 | 288,129 |
-| [normalize-html-whitespace](https://www.npmjs.com/package/normalize-html-whitespace) | 837,860 | 226,926 |
-| [winattr](https://www.npmjs.com/package/winattr) | 481,987 | 121,080 |
-| [hidefile](https://www.npmjs.com/package/hidefile) | 472,986 | 117,804 |
+| [is-plain-object](https://www.npmjs.com/package/is-plain-object) | 444,002,877 | 106,665,036 |
+| [camelcase-css](https://www.npmjs.com/package/camelcase-css) | 194,669,314 | 47,088,994 |
+| [relateurl](https://www.npmjs.com/package/relateurl) | 96,393,360 | 22,491,959 |
+| [url-to-options](https://www.npmjs.com/package/url-to-options) | 9,468,835 | 2,195,897 |
+| [isurl](https://www.npmjs.com/package/isurl) | 8,671,358 | 2,012,708 |
+| [http-equiv-refresh](https://www.npmjs.com/package/http-equiv-refresh) | 1,407,268 | 383,289 |
+| [evaluate-value](https://www.npmjs.com/package/evaluate-value) | 1,151,065 | 316,388 |
+| [normalize-html-whitespace](https://www.npmjs.com/package/normalize-html-whitespace) | 881,025 | 230,626 |
+| [winattr](https://www.npmjs.com/package/winattr) | 502,088 | 119,013 |
+| [hidefile](https://www.npmjs.com/package/hidefile) | 489,189 | 115,927 |
 
 ## Top 10 Most Popular [GitHub](https://github.com) Repositories (authored by me)
 
@@ -32,4 +32,4 @@
 | [camelcase-css](https://github.com/stevenvachon/camelcase-css) | 15 |
 
 ---
-File generated on: Sunday, December 13, 2026
+File generated on: Sunday, December 20, 2026
